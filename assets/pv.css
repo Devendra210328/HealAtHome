@@ -20,3 +20,6 @@
 }
 .pv-hero-cta{margin-bottom:22px}
 @media (max-width:768px){.hero-right{order:-1}.hero-right h1{font-size:30px;line-height:1.25}.hero{padding-top:40px}}
+.pv-stars{color:#ffd700;font-size:15px;margin-bottom:8px;letter-spacing:1px}
+.pv-stars span{color:#fff;font-size:12px;opacity:.85;letter-spacing:0;margin-left:6px}
+.testimonials .testimonial-card{background:rgba(15,35,64,.82);border-left-color:#ffd700}
