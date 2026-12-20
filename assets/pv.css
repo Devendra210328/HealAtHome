@@ -126,3 +126,46 @@
 .pv-related a{color:#c41e3a;font-weight:600}
 .pv-card-link{display:inline-block;margin-top:8px;color:#c41e3a;font-weight:600;font-size:14px;text-decoration:none}
 @media (max-width:768px){.pv-trustbar .container>div:last-child{grid-column:1/-1}}
+
+/* ---- Spacing & layout pass (21 Dec 2026) ---- */
+/* 1. heading-to-content gaps and section rhythm */
+.section-title{margin-bottom:24px}
+.pv-section .section-title{margin-bottom:16px}
+.pv-section .section-title+.pv-lead{margin-top:0}
+.pv-section .section-title+.pv-cond-grid,.pv-section .section-title+.pv-steps-list,.pv-section .section-title+.testimonial-cards{margin-top:28px}
+.pv-section{padding:72px 20px}
+.pv-location .section-title{margin-bottom:20px}
+/* 2. inner page title band */
+.page-header{padding-top:72px!important;padding-bottom:48px!important}
+/* 3. about page */
+.mission-vision{margin:36px 0 0!important}
+.content-section+.content-section:not([style]){padding-top:16px}
+.therapist-profile{margin:0!important}
+.values-grid{grid-template-columns:repeat(3,1fr)!important;margin-top:28px!important}
+/* 4. services: guide link on its own line */
+.service-card-body{flex-direction:column;gap:6px}
+.pv-card-link{display:block;margin-top:4px;padding:6px 0}
+/* 6. booking panel aligned to top of form */
+#form-section .pv-two-col{align-items:start}
+/* 7. contact form card fits its content */
+.contact-wrapper{align-items:start}
+/* 8. tap targets */
+.mobile-menu-toggle{min-width:44px;min-height:44px;font-size:26px!important}
+.blog-link{display:inline-block;padding:10px 0}
+.breadcrumb a{display:inline-block;padding:8px 2px}
+.pv-toggle label{min-height:36px}
+@media (max-width:900px){.values-grid{grid-template-columns:1fr 1fr!important}}
+@media (max-width:768px){
+  .pv-section{padding:48px 16px}
+  .page-header{padding-top:44px!important;padding-bottom:36px!important}
+  .page-header h1{font-size:28px!important}
+  /* 5. homepage hero on phones */
+  .hero{padding-left:12px!important;padding-right:12px!important}
+  .hero-box{padding:24px 18px!important}
+  .img-main{height:220px!important}
+  .img-overlap{display:none!important}
+  .pv-areas .pv-lead{text-align:left}
+  .values-grid{grid-template-columns:1fr!important}
+  .content-section{padding:48px 16px}
+}
+@media (max-width:768px){.hero-left{padding-bottom:0!important}}
